@@ -2,55 +2,45 @@
 layout: base
 ---
 
-<div class="container">
-  <div class="row">
-    <div class="col-md-6 col-md-offset-1 vcenter idxHdr">
-      <div style='font-size: 2em; color: #4582ec; font-weight: bold; padding-bottom: 0.3em;'>Amara Dinesh Kumar</div>
-      <div style='font-size: 1.2em;'>
-        Senior AI/ML Associate &amp; Applied Researcher<br />
-      </div>
-      <div style='font-size: 1.2em'>
-        <a href="https://www.jpmorganchase.com/">JPMorgan Chase &amp; Co.</a> &middot; Hyderabad, India<br />
-      </div>
-      <br/>
+<section class="hero">
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <span class="eyebrow"><i class="fa fa-map-marker"></i> Hyderabad, India &middot; open to relocation</span>
+      <h1>Amara Dinesh Kumar</h1>
+      <p class="hero-role">Senior AI/ML Associate &amp; Applied Researcher</p>
+      <p class="hero-sub">Open-weight LLM post-training &middot; evaluation &middot; agentic platforms</p>
+      <p class="hero-org"><a href="https://www.jpmorganchase.com/" target="_blank" rel="noopener">JPMorgan Chase &amp; Co.</a></p>
 
-      <div style="padding: 0.3em; background-color: #4582ec; display: inline-block; border-radius: 4px; font-size: 1.2em;">
-        <a href="https://dineshresearch.github.io/data/cv-dinesh.pdf" target='_blank' style='text-decoration: none;'>
-          <i style='color: white' class="fa fa-download"></i>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="/data/cv-dinesh.pdf">
+          <i class="fa fa-download"></i> Download CV
         </a>
-       
-        <a href="/data/cv-dinesh.pdf" target='_blank' style='color: white; text-decoration: none;'>CV</a>
+        <a class="btn" href="https://github.com/dineshresearch" target="_blank" rel="noopener">
+          <i class="fa fa-github"></i> GitHub
+        </a>
+        <a class="btn" href="https://scholar.google.com/citations?user=ifPShVAAAAAJ&hl=en" target="_blank" rel="noopener">
+          <i class="ai ai-google-scholar"></i> Scholar
+        </a>
+        <a class="btn" href="https://www.linkedin.com/in/amara-dinesh-kumar-7b141252" target="_blank" rel="noopener">
+          <i class="fa fa-linkedin"></i> LinkedIn
+        </a>
       </div>
 
-      <ul class="list-inline idxIcons" style='font-size: 1.9em; margin-top: 0.5em;'>
-        <li>
-          <a href="https://github.com/dineshresearch" target="_blank">
-            <i class="fa fa-fw fa-github"></i></a>
-        </li>
-        <li>
-          <a href="https://scholar.google.com/citations?user=ifPShVAAAAAJ&hl=en" target="_blank">
-          <i class="ai ai-google-scholar"></i></a>
-        </li>
-      
-        <li>
-          <a href="https://www.linkedin.com/in/amara-dinesh-kumar-7b141252" target="_blank">
-            <i class="fa fa-fw fa-linkedin"></i></a>
-        </li>
-       
+      <ul class="hero-stats">
+        <li><strong>11+</strong><span>years engineering</span></li>
+        <li><strong>8+</strong><span>years applied ML</span></li>
+        <li><strong>8</strong><span>papers</span></li>
+        <li><strong>500+</strong><span>citations</span></li>
       </ul>
     </div>
-    <div class="col-md-2 vcenter idxHdr">
-      <a href="/images/dinesh_photo.png">
-        <img src="/images/dinesh_photo.png"
-             style="border-radius: 20px; margin: 10px; max-width: none;"
-             alt="Me."/>
-      </a>
+    <div class="hero-portrait">
+      <img src="/images/dinesh_photo.png" alt="Portrait of Amara Dinesh Kumar">
     </div>
   </div>
+</section>
 
-  <div class="row">
-    <div class="col-md-10 col-md-offset-1">
-      {{ content }}
-    </div>
+<main class="page">
+  <div class="container">
+    {{ content }}
   </div>
-</div>
+</main>

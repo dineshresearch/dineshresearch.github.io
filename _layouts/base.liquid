@@ -1,101 +1,67 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <title>{{ page.title }}</title>
 
   <meta name="author" content="{{ site.name }}" />
   <meta name="description" content="{{ site.description }}" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+  <meta name="theme-color" content="#4f46e5" />
 
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="{{ page.title }}" />
+  <meta property="og:description" content="{{ site.description }}" />
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}" />
+
+  <link rel="icon" href="/favicon.ico">
   <link rel="alternate" type="application/rss+xml" href="/atom.xml" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
   <link href="/vendor/css/bootstrap.min.css" rel="stylesheet">
   <link href="/vendor/css/font-awesome.min.css" rel="stylesheet">
   <link href="/vendor/css/academicons.min.css" rel="stylesheet">
-  <link href="/vendor/pygments/default.css" rel="stylesheet">
   <link href="/css/bamos.css" rel="stylesheet">
-  <link href="/css/sharingbuttons.css" rel="stylesheet">
-
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="/css/modern.css" rel="stylesheet">
 </head>
 <body>
-	<div class="navbar navbar-default navbar-fixed-top">
-		<div class="container">
-			<div class="row">
-				<div class="col-md-10 col-md-offset-1">
-					<div class="navbar-header">
-						  <a href="/" class="navbar-brand">
-                  <div>
-                      <img src="/images/dinesh_photo_small.png" class="img-circle"></img>
-                      Amara Dinesh Kumar
-                  </div>
-              </a>
-						<button class="navbar-toggle" type="button" data-toggle="collapse"
-                    data-target="#navbar-main">
-							<span class="icon-bar"></span>
-							<span class="icon-bar"></span>
-							<span class="icon-bar"></span>
-						</button>
-					</div>
-					<div class="navbar-collapse collapse" id="navbar-main">
-						<ul class="nav navbar-nav">
-							<li>
-								<a href="/">About</a>
-							</li>
-							<li>
-								<a href="/blog/">Blog</a>
-							</li>
-						</ul>
-						<ul class="nav navbar-nav navbar-right" style="font-size: 1.5em">
-							<li>
-								<a href="http://github.com/dineshresearch" target="_blank">
-									<i class="fa fa-lg fa-github"></i></a>
-							</li>
-							<li>
-								<a href="https://scholar.google.com/citations?user=ifPShVAAAAAJ&hl=en" target="_blank">
-									<i class="ai ai-google-scholar"></i></a>
-							</li>
-							<li>
-								<a href="https://www.linkedin.com/in/amara-dinesh-kumar-7b141252" target="_blank">
-									<i class="fa fa-lg fa-linkedin"></i></a>
-							</li>
-              
-						</ul>
-					</div>
-				</div>
-			</div>
-		</div>
-	</div>
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="brand" href="/">
+        <img src="/images/dinesh_photo_small.png" class="brand-avatar" alt="">
+        <span>Amara Dinesh Kumar</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="/">About</a>
+        <a href="/blog/">Blog</a>
+        <a href="/aerolab/">AeroLab</a>
+        <a href="/data/cv-dinesh.pdf">CV</a>
+      </nav>
+      <div class="nav-social">
+        <a href="https://github.com/dineshresearch" target="_blank" rel="noopener" aria-label="GitHub">
+          <i class="fa fa-github"></i></a>
+        <a href="https://scholar.google.com/citations?user=ifPShVAAAAAJ&hl=en" target="_blank" rel="noopener" aria-label="Google Scholar">
+          <i class="ai ai-google-scholar"></i></a>
+        <a href="https://www.linkedin.com/in/amara-dinesh-kumar-7b141252" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <i class="fa fa-linkedin"></i></a>
+      </div>
+    </div>
+  </header>
 
   {{ content }}
 
-  <script src="/js/sp.js"></script>
-  <script src="/vendor/js/jquery.min.js"></script>
-  <script src="/vendor/js/bootstrap.min.js"></script>
-  <script src="/vendor/js/anchor.min.js"></script>
-  <script src="/vendor/js/jquery.toc.js"></script>
-  <script type="text/javascript">
-   try {
-       var snowplowTracker = Snowplow.getTrackerUrl('joule.isr.cs.cmu.edu:8081');
-       snowplowTracker.enableLinkTracking();
-       snowplowTracker.trackPageView();
-   } catch (err) {}
-
-   (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-   (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-   m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-   })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
-
-   ga('create', 'UA-102191838-1', 'auto');
-   ga('send', 'pageview');
-
-   $("#toc").toc({
-       'headings': 'h2,h3'
-   });
-   anchors.add('h2,h3');
-  </script>
-
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>&copy; {{ site.time | date: "%Y" }} Amara Dinesh Kumar &middot; Hyderabad, India</p>
+      <p>
+        <a href="mailto:dineshkumar.amara@gmail.com">dineshkumar.amara@gmail.com</a>
+        &middot; <a href="https://dineshresearch.github.io/">dineshresearch.github.io</a>
+      </p>
+      <p class="footer-note">Built with Jekyll, hosted on GitHub Pages.</p>
+    </div>
+  </footer>
 </body>
-
 </html>

@@ -1,205 +1,262 @@
-I am a lead AI/ML engineer and applied researcher at <a href="https://www.jpmorganchase.com/" target="_blank">JPMorgan Chase &amp; Co.</a> in Hyderabad, India, with <b>11+ years of software engineering</b> and <b>8+ years of applied ML</b>. My work centers on open-weight LLM post-training &mdash; SFT, RLHF, DPO and GRPO/RLVR with LoRA/QLoRA/PEFT &mdash; together with preference and verifier-grounded training data, held-out evaluation, distributed multi-GPU experiments and production inference benchmarks. I also build agent and evaluation platforms, and I care about trace-level failure attribution, reproducibility and evidence-based release decisions.
+<section class="section">
+  <div class="section-head">
+    <span class="kicker">Profile</span>
+    <h2 class="section-title"><i class="fa fa-user"></i> About</h2>
+  </div>
+  <p class="lede">I am a lead AI/ML engineer and applied researcher at <a href="https://www.jpmorganchase.com/" target="_blank" rel="noopener">JPMorgan Chase &amp; Co.</a> in Hyderabad, India, with <strong>11+ years of software engineering</strong> and <strong>8+ years of applied ML</strong>. My work centers on open-weight LLM post-training &mdash; SFT, RLHF, DPO and GRPO/RLVR with LoRA/QLoRA/PEFT &mdash; together with preference and verifier-grounded training data, held-out evaluation, distributed multi-GPU experiments and production inference benchmarks. I also build agent and evaluation platforms, and I care about trace-level failure attribution, reproducibility and evidence-based release decisions.</p>
+  <p class="muted">I strongly believe in open science and reproducible research and actively publish code on my <a href="https://github.com/dineshresearch/" target="_blank" rel="noopener">GitHub profile</a>.</p>
+</section>
 
-I strongly believe in open science and reproducible research and actively publish code on my <a href="https://github.com/dineshresearch/" target="_blank">GitHub profile</a>.<br><br>
-<b>I am available on the job market!!</b>
+<section class="section">
+  <div class="section-head">
+    <span class="kicker">Career</span>
+    <h2 class="section-title"><i class="fa fa-briefcase"></i> Experience</h2>
+  </div>
 
-## <i class="fa fa-chevron-right"></i> Experience
+  <ol class="timeline">
+    <li class="timeline-item">
+      <div class="card exp-card">
+        <div class="exp-top">
+          <h3 class="exp-role">Senior AI/ML Associate</h3>
+          <span class="exp-dates">Feb 2026 &ndash; Present</span>
+        </div>
+        <p class="exp-org"><strong>JPMorgan Chase &amp; Co.</strong> &middot; Hyderabad, India</p>
+        <p>Lead applied AI research and technical delivery for QAAS, an agentic quality platform processing 100,000+ customer-care interactions/day; align operations, risk, compliance, product and engineering on research questions, success metrics and deployment controls.</p>
+        <p><strong>BankAlign-RL:</strong> built a reproducible Qwen2.5-1.5B/3B banking-QA prototype using 4-bit QLoRA, TRL and structured evidence-grounded outputs across a seven-stage SFT/DPO/GRPO-RLVR experiment matrix, with synthetic banking transcripts and QA pairs, DPO pairs from label flips and hallucinated evidence, verifier ensembles and agent-/time-disjoint evaluation. Productized evaluation harnesses, rubric libraries, guardrails, retrieval patterns and model routing; contributed to $2M+ in annual operational savings.</p>
+        <div class="tags">
+          <span class="tag">GRPO / RLVR</span><span class="tag">4-bit QLoRA</span><span class="tag">Verifier Ensembles</span><span class="tag">Evaluation</span>
+        </div>
+      </div>
+    </li>
 
-<table class="table table-hover">
-  <tr>
-    <td class="col-md-3">Feb 2026 &ndash; Present</td>
-    <td>
-      <strong>Senior AI/ML Associate</strong><br>
-      JPMorgan Chase &amp; Co. &middot; Hyderabad, India<br>
-      Lead applied AI research and delivery for an agentic quality platform processing 100,000+ customer-care interactions/day. Built <em>BankAlign-RL</em>, an evidence-grounded SLM post-training prototype (Qwen2.5-1.5B/3B, 4-bit QLoRA, TRL, GRPO/RLVR) with a seven-stage SFT/DPO/GRPO experiment matrix, verifier ensembles and agent-/time-disjoint evaluation.
-    </td>
-  </tr>
-  <tr>
-    <td class="col-md-3">Jul 2024 &ndash; Feb 2026</td>
-    <td>
-      <strong>Machine Learning Advisor</strong><br>
-      Evernorth (Cigna) &middot; Hyderabad, India<br>
-      Architected AgentStack, a reusable enterprise agent platform (tool use, memory, planning, recovery, multi-agent coordination, human-in-the-loop). Designed RAG/agent evaluation and model bake-offs; delivered 70% lower operational effort and $250K+ annual savings.
-    </td>
-  </tr>
-  <tr>
-    <td class="col-md-3">Aug 2021 &ndash; Jul 2024</td>
-    <td>
-      <strong>Research Analyst</strong><br>
-      Toshiba Software &middot; Bangalore, India<br>
-      Distributed multi-GPU SFT/RLHF/DPO on Mistral-7B (PyTorch, Transformers/TRL, Accelerate, DeepSpeed/FSDP, LoRA/QLoRA/PEFT). Improved domain-QA accuracy 30&ndash;45% and preference alignment 25%+; benchmarked vLLM, TGI, Triton and TensorRT-LLM.
-    </td>
-  </tr>
-  <tr>
-    <td class="col-md-3">Oct 2014 &ndash; Aug 2021</td>
-    <td>
-      <strong>IT Analyst, R&amp;D / Center of Excellence</strong><br>
-      Tata Consultancy Services &middot; Bangalore, India<br>
-      End-to-end ML pipelines with CI/CD, Docker and AWS; stereo-camera/LiDAR fusion with MobileNet SSD and Kalman filtering, reducing distance RMSE by 93.802&nbsp;mm and MAE by 83.453&nbsp;mm versus individual sensors.
-    </td>
-  </tr>
-</table>
+    <li class="timeline-item">
+      <div class="card exp-card">
+        <div class="exp-top">
+          <h3 class="exp-role">Machine Learning Advisor</h3>
+          <span class="exp-dates">Jul 2024 &ndash; Feb 2026</span>
+        </div>
+        <p class="exp-org"><strong>Evernorth (Cigna)</strong> &middot; Hyderabad, India</p>
+        <p>Architected AgentStack, a reusable enterprise agent platform with tool use, memory, multi-step planning, recovery paths, multi-agent coordination and human-in-the-loop oversight. Designed RAG and agent evaluation across hybrid retrieval, semantic chunking, embedding strategy, metadata filtering and reranking; ran model/provider bake-offs across quality, latency, cost and reliability &mdash; delivering 70% lower operational effort, $250K+ annual savings and 60% lower HR workload.</p>
+        <div class="tags">
+          <span class="tag">Agent Platforms</span><span class="tag">RAG Evaluation</span><span class="tag">Model Bake-offs</span>
+        </div>
+      </div>
+    </li>
 
-## <i class="fa fa-chevron-right"></i> Selected Research &amp; Projects
+    <li class="timeline-item">
+      <div class="card exp-card">
+        <div class="exp-top">
+          <h3 class="exp-role">Research Analyst</h3>
+          <span class="exp-dates">Aug 2021 &ndash; Jul 2024</span>
+        </div>
+        <p class="exp-org"><strong>Toshiba Software</strong> &middot; Bangalore, India</p>
+        <p>Ran distributed multi-GPU SFT/RLHF/DPO on Mistral-7B with PyTorch, Transformers/TRL, Accelerate, DeepSpeed/FSDP and LoRA/QLoRA/PEFT; designed preference data, reward signals, held-out evaluations and GPU benchmarks. Improved domain-QA accuracy 30&ndash;45% and preference alignment 25%+ with per-slice and adversarial ablations; benchmarked vLLM, TGI, Triton and TensorRT-LLM for quality, latency, throughput, cost and reliability.</p>
+        <div class="tags">
+          <span class="tag">SFT / RLHF / DPO</span><span class="tag">DeepSpeed / FSDP</span><span class="tag">vLLM</span>
+        </div>
+      </div>
+    </li>
 
-<table class="table table-hover">
-  <tr>
-    <td>
-      <strong>AeroLab &mdash; LLM Capability-Boundary and Latency Evaluation</strong><br>
-      LLM Evaluation &middot; Frozen Protocol &middot; Failure Attribution &middot; Reproducible Benchmarks<br>
-      A frozen, latency-aware benchmark comparing classical, learned and language-model policies across four UAV mission worlds, with a locked 130-run protocol, an 18-episode frontier extension and released raw traces. Authored a 49-page manuscript and released the harness, protocol manifests and adapters.
-      <a href="/aerolab/">[project page]</a> <a href="https://github.com/dineshresearch/aerolab" target="_blank">[code]</a>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <strong>BankAlign-RL &mdash; Evidence-Grounded SLM Post-Training with GRPO/RLVR</strong><br>
-      GRPO &middot; Qwen2.5 &middot; 4-bit QLoRA &middot; TRL &middot; Preference &amp; Verifier Data &middot; Structured Outputs<br>
-      Reproducible banking-QA prototype with synthetic transcripts and QA pairs, DPO pairs from label flips and hallucinated evidence, and rule/evidence/semantic/policy/consistency verifiers with critical false-PASS penalties.
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <strong>MedQwen3B-Reasoner &mdash; Verifier-Guided Post-Training</strong><br>
-      GRPO &middot; Qwen 3B &middot; PubMedQA &middot; Mathematical Reasoning &middot; Structured Outputs &middot; Unsloth 4-bit<br>
-      GRPO experiments on a 3B model over medical QA and math tasks to study domain reasoning and reward quality.
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <strong>Enterprise Transcript Analysis &mdash; Serverless AI Pipeline</strong><br>
-      AWS &middot; SQS &middot; Lambda &middot; S3 &middot; Glue &middot; CI/CD<br>
-      Event-driven transcript evaluation with SQS fan-out, Lambda routing/analysis workers, S3 results and Glue data-lake integration.
-    </td>
-  </tr>
-</table>
+    <li class="timeline-item">
+      <div class="card exp-card">
+        <div class="exp-top">
+          <h3 class="exp-role">IT Analyst, R&amp;D / Center of Excellence</h3>
+          <span class="exp-dates">Oct 2014 &ndash; Aug 2021</span>
+        </div>
+        <p class="exp-org"><strong>Tata Consultancy Services</strong> &middot; Bangalore, India</p>
+        <p>Built end-to-end ML pipelines covering ingestion, preprocessing, feature engineering, training, validation, error analysis and low-latency inference, deployed with CI/CD, Docker and AWS. Developed stereo-camera/LiDAR fusion with MobileNet SSD and Kalman filtering, reducing distance RMSE by 93.802&nbsp;mm and MAE by 83.453&nbsp;mm versus individual sensors; contributed to 8 AI/ML papers and 500+ citations.</p>
+        <div class="tags">
+          <span class="tag">ML Pipelines</span><span class="tag">Sensor Fusion</span><span class="tag">AWS</span>
+        </div>
+      </div>
+    </li>
+  </ol>
+</section>
 
-## <i class="fa fa-chevron-right"></i> Publications (8)
+<section class="section">
+  <div class="section-head">
+    <span class="kicker">Research</span>
+    <h2 class="section-title"><i class="fa fa-flask"></i> Selected Projects</h2>
+  </div>
 
-<table class="table table-hover">
-  <tr>
-    <td>
-      <strong>Stereo Camera and LiDAR Sensor Fusion-Based Collision Warning System for Autonomous Vehicles</strong><br>
-      <em>Advances in Computational Intelligence Techniques</em>, pp. 239&ndash;252, Springer Singapore, 2020.
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <strong>DeepTrackNet: Camera Based End to End Deep Learning Framework for Real Time Detection, Localization and Tracking for Autonomous Vehicles</strong><br>
-      <em>Intelligent Computing, Information and Control Systems</em>, pp. 299&ndash;307, Springer, 2020.
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <strong>ScaleNet: Scalable and Hybrid Framework for Cyber Threat Situational Awareness Based on DNS, URL, and Email Data Analysis</strong><br>
-      <em>Journal of Cyber Security and Mobility</em>, 2018.
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <strong>Enhanced Domain Generating Algorithm Detection Based on Deep Neural Networks</strong><br>
-      <em>Deep Learning Applications for Cyber Security</em>, pp. 151&ndash;173, Springer, 2019.
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <strong>A Survey on the Impact of DDoS Attacks in Cloud Computing: Prevention, Detection and Mitigation Techniques</strong><br>
-      <em>Intelligent Communication Technologies and Virtual Mobile Networks</em>, pp. 252&ndash;270, Springer, 2019.
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <strong>Novel Deep Learning Model for Traffic Sign Detection Using Capsule Networks</strong><br>
-      arXiv:1805.04424, 2018 &mdash; 97.6% accuracy on GTSRB.
-      <a href="https://arxiv.org/abs/1805.04424" target="_blank">[paper]</a>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <strong>A Brief Survey on Autonomous Vehicle Possible Attacks, Exploits and Vulnerabilities</strong><br>
-      arXiv:1810.04144, 2018.
-      <a href="https://arxiv.org/abs/1810.04144" target="_blank">[paper]</a>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <strong>DeepImageSPAM: Deep Learning Based Image Spam Detection</strong><br>
-      arXiv:1810.03977, 2018.
-      <a href="https://arxiv.org/abs/1810.03977" target="_blank">[paper]</a>
-      <a href="https://github.com/dineshresearch/DeepImageSpam" target="_blank">[code]</a>
-    </td>
-  </tr>
-</table>
+  <div class="grid">
+    <article class="card project-card">
+      <h3>BankAlign-RL &mdash; Evidence-Grounded SLM Post-Training</h3>
+      <div class="tags">
+        <span class="tag">GRPO</span><span class="tag">Qwen2.5</span><span class="tag">QLoRA</span><span class="tag">TRL</span>
+      </div>
+      <p>Reproducible banking-QA prototype with synthetic transcripts and QA pairs, DPO pairs from label flips, hallucinated evidence and wrong-speaker attribution, and rule/evidence/semantic/policy/consistency verifiers with critical false-PASS penalties.</p>
+    </article>
 
-Research record: 8 AI/ML papers, 500+ citations.
+    <article class="card project-card">
+      <h3>MedQwen3B-Reasoner &mdash; Verifier-Guided Post-Training</h3>
+      <div class="tags">
+        <span class="tag">GRPO</span><span class="tag">Qwen 3B</span><span class="tag">PubMedQA</span><span class="tag">Unsloth 4-bit</span>
+      </div>
+      <p>GRPO experiments on a 3B model over medical QA and mathematical reasoning tasks with structured outputs to study domain reasoning and reward quality.</p>
+    </article>
 
-## <i class="fa fa-chevron-right"></i> Education
+    <article class="card project-card">
+      <h3>Enterprise Transcript Analysis &mdash; Serverless AI Pipeline</h3>
+      <div class="tags">
+        <span class="tag">AWS</span><span class="tag">SQS</span><span class="tag">Lambda</span><span class="tag">Glue</span>
+      </div>
+      <p>Event-driven transcript evaluation with SQS fan-out, Lambda routing and analysis workers, S3 results, Glue data-lake integration and CI/CD for large-scale processing.</p>
+    </article>
+  </div>
+</section>
 
-<table class="table table-hover">
-  <tr>
-    <td class="col-md-3">2017 &ndash; 2019</td>
-    <td>
-      <strong>M.Tech., Automotive Electronics</strong> &mdash; CGPA 8.6/10<br>
-      Amrita Vishwa Vidyapeetham, Coimbatore<br>
-      Coursework: Deep Learning (A+), Reinforcement Learning (A+), Multi-Sensor Data Fusion (A+).
-    </td>
-  </tr>
-  <tr>
-    <td class="col-md-3">2010 &ndash; 2014</td>
-    <td>
-      <strong>B.Tech., Electronics &amp; Communication Engineering</strong> &mdash; CGPA 7.84/10<br>
-      JNTU, Hyderabad
-    </td>
-  </tr>
-</table>
+<section class="section">
+  <div class="section-head">
+    <span class="kicker">Peer-reviewed &amp; preprints</span>
+    <h2 class="section-title"><i class="fa fa-book"></i> Publications</h2>
+  </div>
+  <p class="section-note">8 AI/ML papers &middot; 500+ citations</p>
 
-## <i class="fa fa-chevron-right"></i> Skills
+  <ul class="pub-list">
+    <li class="card pub-item">
+      <span class="pub-year">2020</span>
+      <div class="pub-body">
+        <span class="pub-title">Stereo Camera and LiDAR Sensor Fusion-Based Collision Warning System for Autonomous Vehicles</span>
+        <span class="pub-venue">Advances in Computational Intelligence Techniques, pp. 239&ndash;252, Springer Singapore</span>
+      </div>
+    </li>
+    <li class="card pub-item">
+      <span class="pub-year">2020</span>
+      <div class="pub-body">
+        <span class="pub-title">DeepTrackNet: Camera Based End to End Deep Learning Framework for Real Time Detection, Localization and Tracking for Autonomous Vehicles</span>
+        <span class="pub-venue">Intelligent Computing, Information and Control Systems, pp. 299&ndash;307, Springer</span>
+      </div>
+    </li>
+    <li class="card pub-item">
+      <span class="pub-year">2018</span>
+      <div class="pub-body">
+        <span class="pub-title">ScaleNet: Scalable and Hybrid Framework for Cyber Threat Situational Awareness Based on DNS, URL, and Email Data Analysis</span>
+        <span class="pub-venue">Journal of Cyber Security and Mobility</span>
+      </div>
+    </li>
+    <li class="card pub-item">
+      <span class="pub-year">2019</span>
+      <div class="pub-body">
+        <span class="pub-title">Enhanced Domain Generating Algorithm Detection Based on Deep Neural Networks</span>
+        <span class="pub-venue">Deep Learning Applications for Cyber Security, pp. 151&ndash;173, Springer</span>
+      </div>
+    </li>
+    <li class="card pub-item">
+      <span class="pub-year">2019</span>
+      <div class="pub-body">
+        <span class="pub-title">A Survey on the Impact of DDoS Attacks in Cloud Computing: Prevention, Detection and Mitigation Techniques</span>
+        <span class="pub-venue">Intelligent Communication Technologies and Virtual Mobile Networks, pp. 252&ndash;270, Springer</span>
+      </div>
+    </li>
+    <li class="card pub-item">
+      <span class="pub-year">2018</span>
+      <div class="pub-body">
+        <span class="pub-title">Novel Deep Learning Model for Traffic Sign Detection Using Capsule Networks</span>
+        <span class="pub-venue">arXiv:1805.04424 &middot; 97.6% accuracy on GTSRB</span>
+        <span class="pub-links"><a href="https://arxiv.org/abs/1805.04424" target="_blank" rel="noopener">paper</a></span>
+      </div>
+    </li>
+    <li class="card pub-item">
+      <span class="pub-year">2018</span>
+      <div class="pub-body">
+        <span class="pub-title">A Brief Survey on Autonomous Vehicle Possible Attacks, Exploits and Vulnerabilities</span>
+        <span class="pub-venue">arXiv:1810.04144</span>
+        <span class="pub-links"><a href="https://arxiv.org/abs/1810.04144" target="_blank" rel="noopener">paper</a></span>
+      </div>
+    </li>
+    <li class="card pub-item">
+      <span class="pub-year">2018</span>
+      <div class="pub-body">
+        <span class="pub-title">DeepImageSPAM: Deep Learning Based Image Spam Detection</span>
+        <span class="pub-venue">arXiv:1810.03977</span>
+        <span class="pub-links"><a href="https://arxiv.org/abs/1810.03977" target="_blank" rel="noopener">paper</a> &middot; <a href="https://github.com/dineshresearch/DeepImageSpam" target="_blank" rel="noopener">code</a></span>
+      </div>
+    </li>
+  </ul>
+</section>
 
-<table class="table table-hover">
-  <tr>
-    <td class='col-md-3'>LLM Post-Training &amp; RL</td>
-    <td markdown="1">
-Open-weight LLMs, SFT, RLHF, DPO, GRPO, RLVR, PPO, preference optimization, reward modeling, verifier ensembles, reward-hacking analysis, ablations, LoRA/QLoRA/PEFT, 4-bit QLoRA
-    </td>
-  </tr>
-  <tr>
-    <td class='col-md-3'>Training Data &amp; Evaluation</td>
-    <td markdown="1">
-Synthetic instruction data, multi-turn conversations, structured outputs, preference pairs, counterexamples, source-grounded authoring, quality filtering, dataset versioning, contamination controls, agent-/time-disjoint splits, held-out suites, LLM-as-a-judge, human review, error taxonomy
-    </td>
-  </tr>
-  <tr>
-    <td class='col-md-3'>Models, Training &amp; Inference</td>
-    <td markdown="1">
-Mistral-7B, Qwen2.5/Qwen 3B, PyTorch, Hugging Face Transformers/Datasets/TRL, Accelerate, DeepSpeed, FSDP, distributed/resource-constrained training, GPU optimization, quantized serving, vLLM, TGI, Triton, TensorRT-LLM
-    </td>
-  </tr>
-  <tr>
-    <td class='col-md-3'>Production Engineering &amp; Agents</td>
-    <td markdown="1">
-Python, SQL, C/C++, FastAPI, AWS (Lambda, SQS, S3, Glue, Bedrock), Docker, Kubernetes/OpenShift, CI/CD, MLflow, tool/function calling, structured outputs, multi-step orchestration, observability, traceability
-    </td>
-  </tr>
-  <tr>
-    <td class='col-md-3'>AI-Assisted Engineering</td>
-    <td markdown="1">
-Claude Code, GitHub Copilot, Codex, Cursor, AI-first development workflows, rapid prototyping, code generation and review
-    </td>
-  </tr>
-  <tr>
-    <td class='col-md-3'>Leadership, Safety &amp; Governance</td>
-    <td markdown="1">
-Architecture and design reviews, code reviews, mentoring, workshops, cross-functional delivery, prompt-injection defenses, data provenance, auditability, human approval boundaries, secure data handling
-    </td>
-  </tr>
-</table>
+<section class="section">
+  <div class="section-head">
+    <span class="kicker">Foundation</span>
+    <h2 class="section-title"><i class="fa fa-graduation-cap"></i> Education</h2>
+  </div>
 
-## <i class="fa fa-chevron-right"></i> Certifications &amp; Recognition
+  <div class="edu-grid">
+    <div class="card edu-card">
+      <span class="badge-year">2017 &ndash; 2019</span>
+      <h3>M.Tech., Automotive Electronics</h3>
+      <p class="edu-school">Amrita Vishwa Vidyapeetham, Coimbatore</p>
+      <p class="edu-meta">CGPA 8.6/10 &middot; Deep Learning (A+), Reinforcement Learning (A+), Multi-Sensor Data Fusion (A+)</p>
+    </div>
+    <div class="card edu-card">
+      <span class="badge-year">2010 &ndash; 2014</span>
+      <h3>B.Tech., Electronics &amp; Communication Engineering</h3>
+      <p class="edu-school">JNTU, Hyderabad</p>
+      <p class="edu-meta">CGPA 7.84/10</p>
+    </div>
+  </div>
+</section>
 
-+ AWS Certified Generative AI Developer &ndash; Professional (AIP-C01)
-+ Microsoft Certified: Azure AI Engineer Associate
-+ Microsoft Certified: Azure Data Scientist Associate
-+ Udacity Self-Driving Car Nanodegree
-+ 1st Prize, Innohack 2025
-+ Runner-up, AgentMax Hackathon
-+ 3rd Prize, Seneca Global Hackathon
+<section class="section">
+  <div class="section-head">
+    <span class="kicker">Toolbox</span>
+    <h2 class="section-title"><i class="fa fa-cogs"></i> Skills</h2>
+  </div>
+
+  <div class="skills-grid">
+    <div class="card skill-group">
+      <h3>LLM Post-Training &amp; RL</h3>
+      <div class="chips">
+        <span class="chip">open-weight LLMs</span><span class="chip">SFT</span><span class="chip">RLHF</span><span class="chip">DPO</span><span class="chip">GRPO</span><span class="chip">RLVR</span><span class="chip">PPO</span><span class="chip">preference optimization</span><span class="chip">reward modeling</span><span class="chip">verifier ensembles</span><span class="chip">reward-hacking analysis</span><span class="chip">LoRA/QLoRA/PEFT</span><span class="chip">4-bit QLoRA</span>
+      </div>
+    </div>
+    <div class="card skill-group">
+      <h3>Training Data &amp; Evaluation</h3>
+      <div class="chips">
+        <span class="chip">synthetic instruction data</span><span class="chip">multi-turn data</span><span class="chip">structured outputs</span><span class="chip">preference pairs</span><span class="chip">counterexamples</span><span class="chip">quality filtering</span><span class="chip">dataset versioning</span><span class="chip">contamination controls</span><span class="chip">agent-/time-disjoint splits</span><span class="chip">held-out suites</span><span class="chip">LLM-as-a-judge</span><span class="chip">error taxonomy</span>
+      </div>
+    </div>
+    <div class="card skill-group">
+      <h3>Models, Training &amp; Inference</h3>
+      <div class="chips">
+        <span class="chip">Mistral-7B</span><span class="chip">Qwen2.5 / Qwen 3B</span><span class="chip">PyTorch</span><span class="chip">Transformers</span><span class="chip">TRL</span><span class="chip">Accelerate</span><span class="chip">DeepSpeed</span><span class="chip">FSDP</span><span class="chip">GPU optimization</span><span class="chip">quantized serving</span><span class="chip">vLLM</span><span class="chip">TGI</span><span class="chip">Triton</span><span class="chip">TensorRT-LLM</span>
+      </div>
+    </div>
+    <div class="card skill-group">
+      <h3>Production Engineering &amp; Agents</h3>
+      <div class="chips">
+        <span class="chip">Python</span><span class="chip">SQL</span><span class="chip">C/C++</span><span class="chip">FastAPI</span><span class="chip">AWS</span><span class="chip">Docker</span><span class="chip">Kubernetes/OpenShift</span><span class="chip">CI/CD</span><span class="chip">MLflow</span><span class="chip">tool/function calling</span><span class="chip">structured outputs</span><span class="chip">observability</span><span class="chip">traceability</span>
+      </div>
+    </div>
+    <div class="card skill-group">
+      <h3>AI-Assisted Engineering</h3>
+      <div class="chips">
+        <span class="chip">Claude Code</span><span class="chip">GitHub Copilot</span><span class="chip">Codex</span><span class="chip">Cursor</span><span class="chip">AI-first workflows</span><span class="chip">rapid prototyping</span><span class="chip">code generation and review</span>
+      </div>
+    </div>
+    <div class="card skill-group">
+      <h3>Leadership, Safety &amp; Governance</h3>
+      <div class="chips">
+        <span class="chip">architecture and design reviews</span><span class="chip">code reviews</span><span class="chip">mentoring</span><span class="chip">workshops</span><span class="chip">cross-functional delivery</span><span class="chip">prompt-injection defenses</span><span class="chip">data provenance</span><span class="chip">auditability</span><span class="chip">human approval boundaries</span><span class="chip">secure data handling</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <span class="kicker">Credentials</span>
+    <h2 class="section-title"><i class="fa fa-trophy"></i> Certifications &amp; Recognition</h2>
+  </div>
+
+  <ul class="cert-list">
+    <li><i class="fa fa-cloud"></i> AWS Certified Generative AI Developer &ndash; Professional (AIP-C01)</li>
+    <li><i class="fa fa-windows"></i> Microsoft Certified: Azure AI Engineer Associate</li>
+    <li><i class="fa fa-windows"></i> Microsoft Certified: Azure Data Scientist Associate</li>
+    <li><i class="fa fa-car"></i> Udacity Self-Driving Car Nanodegree</li>
+    <li><i class="fa fa-trophy"></i> 1st Prize, Innohack 2025</li>
+    <li><i class="fa fa-trophy"></i> Runner-up, AgentMax Hackathon</li>
+    <li><i class="fa fa-trophy"></i> 3rd Prize, Seneca Global Hackathon</li>
+  </ul>
+</section>
