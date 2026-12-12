@@ -1,7 +1,7 @@
-name: Vinayakumar R
-url: https://github.com/vinayakumarr
+name: Amara Dinesh Kumar
+url: https://dineshresearch.github.io
+description: Senior AI/ML Associate at JPMorgan Chase & Co. working on open-weight LLM post-training and evaluation.
 destination: ./_site
-twitter: vinayakumarr88
 lsi: false
 port: 4000
 markdown: kramdown
